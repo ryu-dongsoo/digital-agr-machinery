@@ -1,0 +1,46 @@
+name: "❓ 수업·실습 질문 (Q&A)"
+description: "실습 코드 오류, 환경 설정, 강의 개념 질문 게시판 (개인 채점 과제 전체 답안 업로드 금지)"
+title: "[Q&A][WeekXX] 질문 요약"
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        공개 Q&A 게시판입니다. **개인 채점 과제(GitHub Classroom) 완성 답안 코드 전체**는 올리지 말고, 오류가 발생한 최소 구간과 메시지만 공유해 주세요.
+  - type: dropdown
+    id: week
+    attributes:
+      label: "관련 주차"
+      options:
+        - "환경 설정 (Setup)"
+        - "Week 01 - 디지털 농업기계 개요 · 작업능률 · AI 검증"
+        - "Week 02 - 동력 시스템 · TCO"
+        - "Week 03 - CAN-FD & ISO 11783"
+        - "Week 04 - GNSS & RTK 자동조향"
+        - "Week 05 - 광학 · 다중분광 · NIR"
+        - "Week 06 - LiDAR · 3D 공간 인식"
+        - "Week 07 - 스마트팜 · 콜드체인 IoT & PID"
+        - "Week 09~14 - VRT · UAV · 자율주행 · 로봇 · Edge AI"
+        - "기타"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: "질문 내용"
+      placeholder: "어느 개념 또는 실습 단계에서 막혔는지 구체적으로 적어 주세요."
+    validations:
+      required: true
+  - type: textarea
+    id: error_log
+    attributes:
+      label: "오류 메시지 / 스크린샷 (해당 시)"
+      render: text
+    validations:
+      required: false
+  - type: textarea
+    id: tried
+    attributes:
+      label: "직접 시도해 본 해결 방법"
+    validations:
+      required: true

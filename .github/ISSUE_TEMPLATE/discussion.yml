@@ -1,0 +1,21 @@
+name: "💬 공학 토론 · 사례 공유"
+description: "농업기계·자율작업·환경제어 사례 및 AI 검증 경험 공유"
+title: "[토론][WeekXX] 주제 요약"
+labels: ["discussion"]
+body:
+  - type: dropdown
+    id: week
+    attributes:
+      label: "관련 주차"
+      options:
+        - "Week 01~03 - 기초 · 동력 · 통신"
+        - "Week 04~07 - 측위 · 센싱 · IoT 제어"
+        - "Week 09~14 - VRT · UAV · 자율주행 · 로봇 · AI"
+    validations:
+      required: true
+  - type: textarea
+    id: content
+    attributes:
+      label: "토론 의견 또는 사례"
+    validations:
+      required: true

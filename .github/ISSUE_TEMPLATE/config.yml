@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 전북대학교 LMS
+    url: https://lms.jbnu.ac.kr/
+    about: 과제 제출 링크(GitHub Classroom), 공지사항, 성적 확인
