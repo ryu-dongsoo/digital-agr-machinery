@@ -53,4 +53,5 @@
 ---
 
 ## 변경 이력 (Changelog)
+- **2026-12-24** [[ryu-dongsoo](mailto:ryudongsoo@jbnu.ac.kr)] feat: 1~7주차 GitHub Classroom `pytest` 스타터 키트 표준화 및 3~7주차 5종 추가(`week01_field_capacity`~`week07_iot_pid`), 전 주차(`1~7주`) 제출 방식 통일 및 CI 확장
 - **2026-12-24** [[ryu-dongsoo](mailto:ryudongsoo@jbnu.ac.kr)] init(2027): 『디지털농업기계개론』 2027 하이브리드 저장소 클린 재구축 (1~14주차 한·영 실습, `week1`·`PID` 시뮬레이터·`Classroom`·`templates`·`CI` 추가, AI 금기어·미출원 키워드 정화)

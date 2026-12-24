@@ -25,10 +25,10 @@ jobs:
         run: |
           python -m py_compile ko/week1/*.py ko/week2/*.py ko/week3/*.py ko/week4/*.py ko/week5/*.py ko/week6/*.py ko/week7/*.py
           python -m py_compile en/week1/*.py en/week2/*.py en/week3/*.py en/week4/*.py en/week5/*.py en/week6/*.py en/week7/*.py
-          python -m py_compile classroom/week01_field_capacity/*.py classroom/week01_field_capacity/tests/*.py
-          python -m py_compile classroom/week02_tractor_tco/*.py classroom/week02_tractor_tco/tests/*.py
+          python -m py_compile classroom/week*/*.py classroom/week*/tests/*.py
 
       - name: Collect Classroom pytest suites
         run: |
-          pytest --collect-only classroom/week01_field_capacity/tests
-          pytest --collect-only classroom/week02_tractor_tco/tests
+          for d in classroom/week*/tests; do
+            pytest --collect-only "$d"
+          done
