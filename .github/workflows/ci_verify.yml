@@ -21,10 +21,10 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Syntax check Weeks 1-7 Python scripts
+      - name: Syntax check Weeks 1-7 & Week 13 Python scripts
         run: |
-          python -m py_compile ko/week1/*.py ko/week2/*.py ko/week3/*.py ko/week4/*.py ko/week5/*.py ko/week6/*.py ko/week7/*.py
-          python -m py_compile en/week1/*.py en/week2/*.py en/week3/*.py en/week4/*.py en/week5/*.py en/week6/*.py en/week7/*.py
+          python -m py_compile ko/week1/*.py ko/week2/*.py ko/week3/*.py ko/week4/*.py ko/week5/*.py ko/week6/*.py ko/week7/*.py ko/week13/step2_coldchain_rsl_fefo_pbl.py
+          python -m py_compile en/week1/*.py en/week2/*.py en/week3/*.py en/week4/*.py en/week5/*.py en/week6/*.py en/week7/*.py en/week13/step2_coldchain_rsl_fefo_pbl.py
           python -m py_compile classroom/week*/*.py classroom/week*/tests/*.py
 
       - name: Collect Classroom pytest suites

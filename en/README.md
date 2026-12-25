@@ -24,8 +24,8 @@ This directory contains the weekly lab materials for the **Introduction to Digit
 | **10** | **Drone Flight Control** | Automated spraying path (Waypoint) generation and flight simulation | [Link](week10/) |
 | **11** | **Autonomous Driving Path Tracking** | Pure Pursuit steering performance analysis based on Ld tuning | [Link](week11/) |
 | **12** | **Field Robots & End-Effectors** | 2-DOF kinematics and soft gripper compliance simulation | [Link](week12/) |
-| **13** | **Agricultural AI & Data Analysis** | No-Code AI (Teachable Machine) based crop/weed classification model | [Link](week13/) |
-| **14** | **System Integration & Industry Analysis** | Global commercialization technology analysis and next-gen digital agriculture | [Link](week14/) |
+| **13** | **Agricultural AI, Edge Inference & Cold-Chain (RSL/FEFO) AIX-PBL** | Multi-lot cold-chain telemetry `RSL` prediction, `FEFO` dispatch & edge vision inference | [Link](week13/) |
+| **14** | **AIX-PBL Team Capstone Validation & Data Governance** | 6-layer system integration validation, `Fail-Safe` & data ownership / right-to-repair debate | [Link](week14/) |
 
 ---
 
@@ -76,8 +76,8 @@ pip install numpy matplotlib
 
 ### Step 5: Submit Reports
 
-- Submit via **GitHub Issues** → [Submission Guide](Lab_Environment_Setup_Guide.md#8-lab-report-submission-github-issue)
-- Title format: `[WeekXX] StudentID_Name_LabReport`
+- Submit via private **GitHub Classroom** repositories (automated `pytest` check + `SUBMISSION_REPORT.md` for Weeks 1–7 and Week 13 `AIX-PBL`; Q&A via GitHub Issues)
+- Include mandatory **AI tool attribution and textbook/physical unit verification notes** at the end of every report
 
 ### Step 6: Quizzes & Discussion
 
@@ -90,9 +90,10 @@ pip install numpy matplotlib
 - **Lab**: Agricultural Smart Robot Lab (ASRL), JBNU
 
 ---
-*© 2026 Jeonbuk National University. All rights reserved.*
+*© 2026–2027 Jeonbuk National University. All rights reserved.*
 
 ## 📝 변경 이력 (Changelog)
+- **2026-12-26 04:05:00** [[유동수](mailto:ryudongsoo@jbnu.ac.kr)] feat(aix-pbl): Add Weeks 13–14 Cold-Chain (`RSL`/`FEFO`) & Edge Inference `AIX-PBL` lab module, benchmark CSV, and GitHub Classroom `pytest` starter kit
 - **2026-05-07 15:19:18** [[ryu-dongsoo](mailto:ryudongsoo@jbnu.ac.kr)] Update video title to explicitly mention Daedong vs John Deere comparison
 - **2026-05-07 15:18:35** [[ryu-dongsoo](mailto:ryudongsoo@jbnu.ac.kr)] Add second Daedong AI Tractor video to lab manuals
 - **2026-05-07 15:15:47** [[ryu-dongsoo](mailto:ryudongsoo@jbnu.ac.kr)] Add Daedong AI Tractor YouTube video link to lab manuals

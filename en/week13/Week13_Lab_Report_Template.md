@@ -1,55 +1,46 @@
-# [Digital Agricultural Machinery] Week 13 Lab Report
+# [Digital Agricultural Machinery] Week 13 AIX-PBL Lab Report
 
-## 1. Personal Information
+## 1. Student Information
 - **Student ID**: 
 - **Name**: 
 - **Submission Date**: 
 
 ---
 
-## 2. Lab Overview: Building a No-Code AI Model (Teachable Machine)
-- **Objective**: To build a deep learning model that distinguishes between crops and weeds without coding, and to analyze the impact of data bias on performance.
+## 2. Lab Overview: Cold-Chain RSL/FEFO Prediction & Edge Vision Inference
+- **Objective**: Quantitatively validate Remaining Shelf-Life (`RSL`) and `FEFO` dispatch priority from multi-lot cold-chain temperature/humidity/shock telemetry, and evaluate vision model generalization and edge inference latency.
 
 ---
 
-## 3. Dataset Construction
-### 3.1 Class Definition and Sample Count
-| Class Name | Object Description | Sample Count (No. of Images) |
-|:---:|---|:---:|
-| **Class 1** | Normal Crop (e.g., actual plant leaf) | |
-| **Class 2** | Weed Proxy (e.g., paper model, etc.) | |
-| **Class 3** | Background (Empty screen) | |
+## 3. [Part A] Cold-Chain RSL & FEFO Dispatch Analysis (`step2_coldchain_rsl_fefo_pbl.py`)
 
-### 3.2 Data Collection Considerations
-- (Describe the efforts made to collect data with various angles, lighting conditions, and distance changes.)
+### 3.1 Multi-Lot 120-h Remaining Shelf-Life (`RSL`) Summary
+| Lot ID | Intake Order (`FIFO`) | `RSL` at 120 h (days) | `FEFO` Dispatch Rank | Recommended Channel (Local Immediate vs. Long-Distance) |
+| :---: | :---: | :---: | :---: | :--- |
+| **LOT-A** | 1 | | | |
+| **LOT-B** | 2 | | | |
+| **LOT-C** | 3 | | | |
+| **LOT-D** | 4 | | | |
 
----
-
-## 4. Model Training and Results (Training)
-### 4.1 Hyperparameter Settings
-- **Epochs**: 
-- **Batch Size**: 
-- **Learning Rate**: 
-
-### 4.2 Training Result Screenshot
-> (Capture and attach the training completion or inference screen from Teachable Machine)
+### 3.2 Plot Attachment & Priority Reversal Discussion
+- Required figure: `step2_rsl_fefo_result.png`
+- Quantitative spoilage-risk reduction under `FEFO` vs. `FIFO` and batch inference latency (`ms`, Laptop CPU vs. shared GPU / `Jetson`):
 
 ---
 
-## 5. Evaluation and Analysis
-### 5.1 Recognition Rate Test according to Environmental Changes
-| Test Environment | Normal Crop Rec. Rate (%) | Weed Rec. Rate (%) | Remarks (Notables) |
-|:---:|:---:|:---:|---|
+## 4. [Part B] Vision Classification/Detection Generalization Test
+
+| Test Condition | Normal Crop Rec. Rate (%) | Weed Rec. Rate (%) | Remarks (Occlusion / Lighting) |
+| :---: | :---: | :---: | :--- |
 | **Same as Training** | | | |
 | **Changed Background** | | | |
 | **Changed Lighting** | | | |
 
-### 5.2 Discussion on Generalization Performance and Limitations
-- (Describe the model's reaction when shown a new, untrained object and the specific situations where the model malfunctions.)
-- (Discuss how the dataset should be supplemented to solve the data bias problem.)
+- Mitigation measures for dataset bias and field edge deployment (`Jetson` / lighting enclosure):
 
 ---
 
-## 6. Conclusion and Future Directions
-- **Field Application Idea**: (Describe what scenarios would be possible if the model created in this lab were mounted on actual agricultural machinery or robots.)
-- **Lab Reflection**: 
+## 5. AI Usage & Physical Formula Verification (Mandatory)
+| AI Tool | Scope of Assistance | Textbook & `Q₁₀`/`VPD` Formula Cross-Check Result |
+| :--- | :--- | :--- |
+| | | |

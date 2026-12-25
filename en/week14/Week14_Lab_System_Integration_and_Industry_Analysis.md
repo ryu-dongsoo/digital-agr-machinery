@@ -1,50 +1,40 @@
-# Week 14 Lab: Digital Agriculture System Integration Design and Industry Analysis
+# Week 14 Lab: AIX-PBL Team Capstone Validation & Data Governance Debate
 
 ## 🎯 Lab Overview
-- **Objective**: Design an integrated architecture combining individual technologies (sensors, kinematics, autonomous driving, and AI) studied throughout the semester into a single agricultural robotic system, and compare it with real-world commercialized industrial cases.
-- **Lab Format**: System design workshop and technical analysis report writing.
-- **Core Learning Concepts**: System Integration (SI), Sense-Think-Act Loop, Fail-Safe Design, Technology Ethics.
+- **Objective**: Synthesize the 6-layer digital agricultural machinery architecture (power, sensing, communication, edge AI/control, actuation, monitoring) into an **AIX-PBL problem-solving system design**, validate quantitative feasibility, and debate data governance and right-to-repair ethics.
+- **Format**: `AIX-PBL` Team Capstone Presentations (Periods 1–2) & Data Governance Debate (Period 3).
+- **Design Sheet**: [`templates/capstone_system_sheet_en.md`](../../templates/capstone_system_sheet_en.md)
 
 ---
 
-## 🛠 [Step 1] Global Commercialized Technology Case Analysis
-Select and analyze in detail one of the global corporate technologies covered in the lecture.
-
-1. **Target Selection**: John Deere 8R (fully autonomous), See & Spray (precision spraying), Monarch (electrification), Fendt Xaver (swarm robotics), etc.
-2. **Analysis Points**:
-   - What agricultural challenges (Labor, Cost, Environment) does this technology solve?
-   - What are the core sensors (Perception) and algorithms (AI/Control) utilized?
-   - What is the key differentiator compared to traditional mechanical equipment?
-
----
-
-## 🏗️ [Step 2] Virtual Agricultural Robot System Integration Design
-Define an agricultural problem you wish to solve and design a robotic system to address it.
-
-1. **Problem Definition**: Specify a target crop (e.g., Apple, Strawberry) and a concrete operation (e.g., harvesting, pruning, spraying).
-2. **Perception**: Determine which combination of sensors (LiDAR, RGB-D camera, GNSS, etc.) will be used to perceive the surrounding environment and crops.
-3. **Decision**: Design how the robot will process the perceived data to make decisions (path generation, object classification, grasping plans).
-4. **Actuation**: Decide how the physical actions (driving, robot arm movements, nozzle spraying) will be executed.
+## 🛠 [Step 1] Commercial Technology Benchmark Analysis
+1. **Benchmark Candidates**:
+   - **Track A (Smart Field Machinery & Robotics)**: Daedong/TYM autonomous tractors, John Deere 8R & See & Spray, Monarch electric tractor, Fendt Xaver swarm robots.
+   - **Track B (Post-Harvest Cold-Chain & Smart APC)**: Agricultural Processing Center (`APC`) cold-room telemetry, temperature/humidity (`VPD`)/shock-based Remaining Shelf-Life (`RSL`) prediction, and `FEFO` dispatch management.
+2. **Comparison Criteria**:
+   - Target field problem (labor shortage, chemical reduction, post-harvest spoilage reduction).
+   - Sensor suite, network protocol (`ISOBUS`/`MQTT`/`LoRaWAN`), and edge inference hardware (`Jetson`/`MCU`).
 
 ---
 
-## 🛡️ [Step 3] Reliability and Safety Design (Fail-Safe)
-Establish strategies to ensure system reliability in harsh outdoor environments (mud, dust, network disconnects).
+## 🏗️ [Step 2] AIX-PBL 6-Layer System Integration Design
+Each team selects Track A or Track B and completes quantitative system specifications:
 
-1. **Failure Assumptions**: Simulate scenarios where sensors are blocked or GNSS signals are lost.
-2. **Safety Feature Design**: Devise a 'Fail-Safe' architecture including emergency stop mechanisms, sensor redundancy, and autonomous return-to-base in case of communication loss.
-
----
-
-## 📝 [Step 4] Technology Ethics Reflection and Report Writing
-Based on the lab outcomes, complete the [Week 14 Lab Report].
-
-- **Data Sovereignty**: Who should own the field data collected by your designed robot — the farmer or the company?
-- **Right to Repair**: Will you design the robot so that farmers can repair it themselves, or will the manufacturer maintain exclusive control for safety and security?
-- **Social Responsibility**: Write your perspective as an engineer on how your technology will impact rural labor and employment.
+1. **Problem Definition**: Target crop, operating environment, and quantitative engineering target (field efficiency gain, spray saving, or spoilage-loss reduction).
+2. **Perception & Network**: Multimodal sensor selection, sampling rate, and communication bandwidth budget.
+3. **Decision & Edge Compute**: Path tracking / variable-rate control or physics-informed `Q₁₀` + ML `RSL`/`FEFO` dispatch logic, including latency (`ms`) and power verification.
+4. **Actuation & Economics**: Actuator/dispatch specifications, initial cost, and `TCO` break-even period.
 
 ---
 
-### 💡 Tips
-- Consider how to utilize the **ROS (Robot Operating System)** methodology, introduced in the second half of the lecture, for your system integration design.
-- Rather than abstract ideas, integrating concrete kinematics and AI knowledge practiced in the Week 12 and 13 labs will yield higher evaluations.
+## 🛡️ [Step 3] Reliability & Fail-Safe Design
+1. **Fault Scenarios**: Sensor occlusion, `GNSS` dropout, wireless disconnection, or cold-room cooling fault.
+2. **Countermeasures**: Emergency stop, sensor redundancy, local offline buffering with batch recovery, and operator alerts.
+
+---
+
+## 📝 [Step 4] Data Governance Reflection & Report Submission
+Complete [`Week14_Lab_Report_Template.md`](Week14_Lab_Report_Template.md) addressing:
+- **Data Ownership**: Ownership and benefit-sharing rules for farm and `APC` operational datasets.
+- **Right to Repair**: Engineering trade-offs between manufacturer `DRM`/safety locks and farmer repairability.
+- **AI Verification Disclosure**: AI tools used, scope, and textbook/physical unit verification records.

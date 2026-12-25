@@ -15,7 +15,7 @@
    - 이름 예시: **`JBNU-DAM-2027-1`**
    - 수강생 명단(`Roster`): LMS 출석부에서 추출한 **`학번_이름`** 목록 업로드
 3. **주차별 템플릿 저장소 생성**
-   - 각 과제 폴더(`week01_field_capacity/` ~ `week07_iot_pid/`)를 **Template repository**로 지정 (`assignment.py` 스켈레톤 + `tests/` + `SUBMISSION_REPORT.md` 포함)
+   - 각 과제 폴더(`week01_field_capacity/` ~ `week07_iot_pid/`, `week13_coldchain_rsl_pbl/`)를 **Template repository**로 지정 (`assignment.py` 스켈레톤 + `tests/` + `SUBMISSION_REPORT.md` 포함)
 
 ---
 
@@ -40,7 +40,7 @@
 
 ---
 
-## 4. 포함된 스타터 과제 목록 (1~7주차)
+## 4. 포함된 스타터 과제 목록 (1~7주차 + 13주차 AIX-PBL)
 
 | 폴더 | 주차 | 자동채점 검증 항목 (`pytest`) |
 | :--- | :---: | :--- |
@@ -51,3 +51,4 @@
 | [`week05_ndvi_nir/`](./week05_ndvi_nir/) | 5주차 | `compute_ndvi`, `classify_vigor`, `beer_lambert_absorbance` |
 | [`week06_lidar_canopy/`](./week06_lidar_canopy/) | 6주차 | `estimate_ground_z`, `canopy_height_and_spread`, `voxel_volume_m3` |
 | [`week07_iot_pid/`](./week07_iot_pid/) | 7주차 | `saturation_vapor_pressure_kpa`, `compute_vpd_kpa`, `pid_step` (Anti-windup) |
+| [`week13_coldchain_rsl_pbl/`](./week13_coldchain_rsl_pbl/) | 13주차 | `q10_rate_multiplier`, `predict_remaining_shelf_life_days`, `rank_fefo_dispatch` (콜드체인 AIX-PBL) |

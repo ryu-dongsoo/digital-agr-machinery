@@ -24,8 +24,8 @@
 | **10** | **농업용 드론(UAV) 비행 제어** | 자동 비행 경로(Waypoint) 생성 및 방제 시뮬레이션 | [Link](week10/) |
 | **11** | **자율주행 경로 추종 시뮬레이션** | 전방 주시 거리(Ld) 튜닝에 따른 Pure Pursuit 조향 성능 분석 | [Link](week11/) |
 | **12** | **필드 로봇 및 엔드 이펙터** | 2-DOF 기구학 연산 및 소프트 그리퍼 형태 순응성 시뮬레이션 | [Link](week12/) |
-| **13** | **농업 인공지능(AI) 및 데이터 분석** | No-Code AI (Teachable Machine) 기반 작물/잡초 판독 모델 구축 | [Link](week13/) |
-| **14** | **시스템 통합 및 산업 분석** | 글로벌 상용화 기술 분석 및 차세대 디지털 농업 시스템 설계 | [Link](week14/) |
+| **13** | **농업 AI · 엣지 추론 & 콜드체인 품질예측(RSL·FEFO) AIX-PBL** | 과실 저온유통 온습도·충격 시계열 기반 `RSL` 예측·`FEFO` 출하 분석 및 비전/엣지 추론 | [Link](week13/) |
+| **14** | **AIX-PBL 팀 과제 최종 검증 & 데이터 거버넌스** | 6계층 시스템 통합 설계 검증, `Fail-Safe` 및 데이터 소유권·자가 수리권 토론 | [Link](week14/) |
 
 ---
 
@@ -76,8 +76,8 @@ pip install numpy matplotlib
 
 ### 5단계: 보고서 제출
 
-- **GitHub Issue**를 통해 제출 → [제출 가이드](실습_환경_설정_가이드.md#8-실습-보고서-제출-github-issue)
-- 제목 형식: `[WeekXX] 학번_이름_실습보고서`
+- **GitHub Classroom** 비공개 저장소(`pytest` 자동채점 + `SUBMISSION_REPORT.md`, 1~7주차 및 13주차 `AIX-PBL`)를 통해 제출 (Q&A 및 보충 제출은 GitHub Issues 활용)
+- 보고서 말미에 **AI 도구명 · 활용 범위 · 교재 및 물리 수식 대조 검증 결과** 필수 기재
 
 ### 6단계: 퀴즈 및 토론
 
@@ -90,9 +90,10 @@ pip install numpy matplotlib
 - **연구실**: 전북대학교 농업생명과학대학 4호관 311호 (ASRL)
 
 ---
-*© 2026 Jeonbuk National University. All rights reserved.*
+*© 2026–2027 Jeonbuk National University. All rights reserved.*
 
 ## 📝 변경 이력 (Changelog)
+- **2026-12-26 04:05:00** [[유동수](mailto:ryudongsoo@jbnu.ac.kr)] feat(aix-pbl): 13~14주차 콜드체인 시계열 품질예측(`RSL`·`FEFO`) 및 엣지 추론 `AIX-PBL` 실습 코드·데이터셋·Classroom 자동채점 동기화
 - **2026-05-15 04:22:00** [[ryu-dongsoo](mailto:ryudongsoo@jbnu.ac.kr)] Add Week 14 System Integration and Industry Analysis materials
 - **2026-05-15 03:36:00** [[ryu-dongsoo](mailto:ryudongsoo@jbnu.ac.kr)] Add Week 13 Agricultural AI lab materials and Quiz/Report
 - **2026-05-15 03:15:00** [[ryu-dongsoo](mailto:ryudongsoo@jbnu.ac.kr)] Add Week 12 Field Robot and End-effector lab materials

@@ -23,8 +23,8 @@
 | **Week 10** | 농업용 드론(UAV) 방제 경로 모의실험 | [`ko/week10/`](ko/week10/) |
 | **Week 11** | 자율주행 구조 및 경로 추종 모의실험 | [`ko/week11/`](ko/week11/) |
 | **Week 12** | 필드 로봇 기구학 및 엔드 이펙터 설계 | [`ko/week12/`](ko/week12/) |
-| **Week 13** | 농업 인공지능(AI) 및 No-Code 모델 구축 | [`ko/week13/`](ko/week13/) |
-| **Week 14** | 시스템 통합 및 산업 분석 | [`ko/week14/`](ko/week14/) |
+| **Week 13** | 농업 인공지능 · 엣지 추론 & 콜드체인 품질예측(`RSL`·`FEFO`) `AIX-PBL` | [`ko/week13/`](ko/week13/) |
+| **Week 14** | `AIX-PBL` 팀 과제 최종 설계 검증 & 데이터 거버넌스 토론 | [`ko/week14/`](ko/week14/) |
 
 - [실습 환경 설정 가이드](ko/실습_환경_설정_가이드.md) · [퀴즈 모음 (`QUIZ_BANK`)](ko/QUIZ_BANK.md) · [실습 보고서 양식](templates/lab_report_template_ko.md) · [팀 과제 설계 요약서](templates/capstone_system_sheet_ko.md) · [교수자 Classroom 가이드](classroom/README.md)
 
@@ -45,13 +45,14 @@
 | **Week 10** | Drone Waypoint Generation & Simulation | [`en/week10/`](en/week10/) |
 | **Week 11** | Autonomous Driving & Path Tracking Simulation | [`en/week11/`](en/week11/) |
 | **Week 12** | Field Robots & End-Effector Design | [`en/week12/`](en/week12/) |
-| **Week 13** | Agricultural AI & No-Code Model Building | [`en/week13/`](en/week13/) |
-| **Week 14** | System Integration & Industry Analysis | [`en/week14/`](en/week14/) |
+| **Week 13** | Agricultural AI, Edge Inference & Cold-Chain (`RSL`/`FEFO`) `AIX-PBL` | [`en/week13/`](en/week13/) |
+| **Week 14** | `AIX-PBL` Team Capstone Validation & Data Governance Debate | [`en/week14/`](en/week14/) |
 
-- [Lab Environment Setup Guide](en/Lab_Environment_Setup_Guide.md) · [Quiz Bank](en/QUIZ_BANK.md) · [Lab Report Template](templates/lab_report_template_en.md) · [Instructor Classroom Guide](classroom/README.md)
+- [Lab Environment Setup Guide](en/Lab_Environment_Setup_Guide.md) · [Quiz Bank](en/QUIZ_BANK.md) · [Lab Report Template](templates/lab_report_template_en.md) · [Team Capstone Design Sheet](templates/capstone_system_sheet_en.md) · [Instructor Classroom Guide](classroom/README.md)
 
 ---
 
-## 변경 이력 (Changelog)
+## 📝 변경 이력 (Changelog)
+- **2026-12-26** [[유동수](mailto:ryudongsoo@jbnu.ac.kr)] feat(aix-pbl): 13~14주차 콜드체인 시계열 품질예측(`RSL`·`FEFO`) 및 엣지 추론 `AIX-PBL` 모듈·벤치마크 데이터셋(`sample_coldchain_lots.csv`)·`GitHub Classroom` 자동채점 키트(`week13_coldchain_rsl_pbl`) 한·영 1:1 반영
 - **2026-12-24** [[ryu-dongsoo](mailto:ryudongsoo@jbnu.ac.kr)] feat: 1~7주차 GitHub Classroom `pytest` 스타터 키트 표준화 및 3~7주차 5종 추가(`week01_field_capacity`~`week07_iot_pid`), 전 주차(`1~7주`) 제출 방식 통일 및 CI 확장
 - **2026-12-24** [[ryu-dongsoo](mailto:ryudongsoo@jbnu.ac.kr)] init(2027): 『디지털농업기계개론』 2027 하이브리드 저장소 클린 재구축 (1~14주차 한·영 실습, `week1`·`PID` 시뮬레이터·`Classroom`·`templates`·`CI` 추가, AI 금기어·미출원 키워드 정화)

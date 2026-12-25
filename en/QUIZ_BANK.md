@@ -211,7 +211,7 @@
 > NDVI has been the remote sensing standard for decades, but suffers from saturation in dense canopies during late growth stages. NDRE partially addresses this but has its own limitations. Investigate when **newer vegetation indices (e.g., EVI, SAVI, MTCI)** may be more useful, and propose an optimal index combination for major Korean crops (rice, apple, strawberry).
 
 **[Discussion 5-2] Multispectral vs Hyperspectral — A Farmer's Practical Choice**
-> Hyperspectral sensors enable highly precise analysis with 100+ continuous spectral bands, but face high cost (tens of thousands of dollars), massive data processing loads (hundreds of GB/flight), and specialist requirements. Multispectral sensors cover 5-10 bands for general use but lack chemical-level diagnostic reapproach. For a **10-hectare apple orchard** adopting drone-based remote sensing, which sensor type would you recommend? Discuss with supporting evidence and assumptions.
+> Hyperspectral sensors enable highly precise analysis with 100+ continuous spectral bands, but face high cost (tens of thousands of dollars), massive data processing loads (hundreds of GB/flight), and specialist requirements. Multispectral sensors cover 5-10 bands for general use but lack chemical-level diagnostic resolution. For a **10-hectare apple orchard** adopting drone-based remote sensing, which sensor type would you recommend? Discuss with supporting evidence and assumptions.
 
 **[Discussion 5-3] The Danger of Uncalibrated Data**
 > DLS (Downwelling Light Sensor) and CRP (Calibrated Reflectance Panel) calibration is critical. However, field pressures (time constraints, lost panels, degraded CRP reflectance) frequently lead to skipped calibration. Identify at least **3 specific error scenarios** where uncalibrated NDVI data could lead to wrong agricultural decisions (e.g., false disease alerts, over-fertilization) and discuss mitigation strategies.
@@ -543,18 +543,18 @@
 - (D) Lubricant Layer
 ---
 
-## Week 13: Agricultural AI and Data Analysis
+## Week 13: Agricultural AI, Edge Inference & Cold-Chain Shelf-Life PBL
 
 ### In-Depth Discussion Questions (3)
 
-**[Discussion 13-1] "Garbage In, Garbage Out" in Agricultural Data**
-> Sensor data collected from outdoor agricultural fields often contains significant noise and missing values. Discuss the critical impact of such contaminated data on AI decision-making (e.g., incorrect pest diagnosis, excessive spraying) and strategies for data pre-processing (cleaning).
+**[Discussion 13-1] "Garbage In, Garbage Out" in Field & Cold-Chain Telemetry**
+> Temperature, humidity (`VPD`), and shock sensor streams collected in fields and cold-chain logistics often contain noise and missing intervals. Discuss how uncleaned telemetry distorts pest diagnosis or Remaining Shelf-Life (`RSL`) predictions, and propose preprocessing strategies (outlier filtering and interpolation).
 
-**[Discussion 13-2] Traditional Machine Learning vs. Deep Learning (CNN)**
-> Compare the differences between traditional machine learning, where humans manually extract features, and deep learning, where the model discovers features on its own, using examples of agricultural image recognition. Discuss which approach would be more efficient in small-scale smart farm environments with limited computational resources.
+**[Discussion 13-2] FIFO vs. Physics-Informed FEFO Dispatch Decisions**
+> Compare conventional First-In, First-Out (`FIFO`) shipping against First-Expired, First-Out (`FEFO`) dispatch that prioritizes lots with shorter Remaining Shelf-Life (`RSL`) due to `Q₁₀` thermal abuse and handling shocks. Discuss the sensing and operational requirements for adopting `FEFO` at an Agricultural Processing Center (`APC`).
 
-**[Discussion 13-3] Real-time Object Detection (YOLO) and Edge AI**
-> Explain why large-scale images collected by autonomous tractors or drones should be processed directly within the equipment (e.g., NVIDIA Jetson) rather than being sent to a cloud server, focusing on communication latency, network disconnections, and safety.
+**[Discussion 13-3] Real-Time Object Detection (YOLO) and Embedded Edge Compute (Jetson)**
+> Explain why high-throughput images and telemetry in autonomous tractors or sorting/logistics lines should be processed directly on embedded edge hardware (e.g., `NVIDIA Jetson`) rather than remote cloud servers, focusing on latency, network dropouts, and power constraints.
 
 ---
 
@@ -584,11 +584,11 @@
 - (C) Data Encryption
 - (D) Data Pruning
 
-**[Q13-5]** During the Teachable Machine practice, what is the fundamental cause of the phenomenon where the recognition rate drops sharply in environments different from the trained background?
-- (A) Decreased internet speed
-- (B) Low reapproach of the webcam
-- **(C) Data bias and lack of generalization performance** ✅
-- (D) Aging of computer hardware
+**[Q13-5]** In fruit cold-chain logistics, which dispatch policy minimizes spoilage by shipping lots with the shortest predicted Remaining Shelf-Life (`RSL`) first—even if they arrived later than well-cooled lots?
+- (A) LIFO (Last-In, First-Out)
+- (B) Fixed-Interval Batch Shipping
+- **(C) FEFO (First-Expired, First-Out)** ✅
+- (D) Random Lot Sampling
 ---
 
 ## Week 14: Global Industry Trends & System Integration Design
